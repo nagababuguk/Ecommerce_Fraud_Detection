@@ -1,0 +1,14 @@
+{
+    "best_parameters": {
+        "hidden_layers": [
+            128,
+            64,
+            32
+        ],
+        "dropout": 0.2,
+        "learning_rate": 0.001,
+        "batch_size": 2048
+    },
+    "best_average_precision": 0.38077804258125103,
+    "search_time_seconds": 1082.4429406999843
+}

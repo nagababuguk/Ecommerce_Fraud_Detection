@@ -1,0 +1,2 @@
+Model,Dataset,Threshold,Accuracy,Precision,Recall,F1 Score,ROC AUC,Average Precision,Training Time (s),Prediction Time (s),Memory Before Training (MB),Peak Sampled Memory (MB),Peak Memory Increase (MB),Model Size (MB),True Negatives,False Positives,False Negatives,True Positives
+XGBoost,Validation,0.5,0.7885382202649552,0.15064196804861316,0.6938425424340917,0.2475399011128827,0.8158598349282496,0.38177097308768415,11.44476690000738,0.17549359999247827,290.73046875,392.703125,101.97265625,0.430908203125,166537,43330,3391,7685

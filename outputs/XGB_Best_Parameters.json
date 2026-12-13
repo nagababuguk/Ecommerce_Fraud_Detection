@@ -1,0 +1,11 @@
+{
+    "best_parameters": {
+        "n_estimators": 150,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+    },
+    "best_average_precision": 0.3832032570768218,
+    "search_time_seconds": 63.33003319997806
+}

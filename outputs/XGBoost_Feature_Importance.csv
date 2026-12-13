@@ -1,0 +1,23 @@
+Feature,Importance
+numerical__Account Age Days,0.3916253
+numerical__Transaction Hour,0.2538166
+numerical__Transaction Amount,0.19930635
+categorical__Device Used_mobile,0.010677061
+categorical__Device Used_tablet,0.009035803
+categorical__Device Used_desktop,0.008664728
+categorical__Product Category_health & beauty,0.008628395
+numerical__Address Mismatch,0.008620118
+numerical__Is Weekend,0.008520094
+categorical__Payment Method_PayPal,0.008477115
+categorical__Payment Method_credit card,0.008458389
+numerical__Customer Age,0.008290682
+numerical__Day of Week,0.008172061
+categorical__Product Category_toys & games,0.008049359
+numerical__Transaction Month,0.008032116
+categorical__Product Category_electronics,0.007971383
+categorical__Payment Method_debit card,0.007800257
+numerical__Quantity,0.007731276
+categorical__Product Category_clothing,0.00767192
+categorical__Payment Method_bank transfer,0.007573462
+numerical__Transaction Day,0.007542377
+categorical__Product Category_home & garden,0.005335081

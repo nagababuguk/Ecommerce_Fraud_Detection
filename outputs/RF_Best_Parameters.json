@@ -1,0 +1,10 @@
+{
+    "best_parameters": {
+        "n_estimators": 100,
+        "max_depth": 20,
+        "min_samples_split": 10,
+        "min_samples_leaf": 5
+    },
+    "best_average_precision": 0.3598991369837885,
+    "search_time_seconds": 354.7033999999985
+}

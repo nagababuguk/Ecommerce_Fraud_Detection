@@ -1,0 +1,61 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# Original datasets
+/data/
+
+# Trained models
+/models/
+*.joblib
+*.pkl
+*.pth
+*.pt
+
+# Generated outputs
+/outputs/*
+
+# Include aggregate evaluation results
+!/outputs/Dataset_Split_Summary.csv
+!/outputs/Feature_Transformation_Summary.csv
+!/outputs/Class_Imbalance_Summary.csv
+!/outputs/Class_Weight_Configuration.json
+!/outputs/*_Results.csv
+!/outputs/*_Best_Parameters.json
+!/outputs/*_Feature_Importance.csv
+!/outputs/*_Training_History.csv
+!/outputs/DNN_Optimisation_History.csv
+!/outputs/Optimised_Thresholds.json
+!/outputs/Final_Model_Evaluation.csv
+!/outputs/Benchmark_Environment.json
+!/outputs/Repeated_Inference_Benchmark.csv
+!/outputs/Computational_Benchmark_Summary.csv
+!/outputs/Consolidated_Academic_Results.csv
+!/outputs/Transformed_Feature_Names.csv
+
+# Exclude raw processed datasets and prediction arrays
+*.npy
+/outputs/*_Dataset.csv
+
+# Academic documents
+/reports/
+
+# Credentials and sensitive information
+.env
+.env.*
+*.pem
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+Model,Dataset,Threshold,Accuracy,Precision,Recall,F1 Score,ROC AUC,Average Precision,Training Time (s),Prediction Time (s),Memory Before Training (MB),Peak Sampled Memory (MB),Peak Memory Increase (MB),Model Size (MB),True Negatives,False Positives,False Negatives,True Positives
+Random Forest,Validation,0.5,0.8332601621232626,0.1768837162636701,0.6366919465511015,0.2768530150753769,0.8126717235968823,0.3581405433261139,96.10553849997814,1.39427109999815,296.28125,688.43359375,392.15234375,139.04906558990479,177051,32816,4024,7052

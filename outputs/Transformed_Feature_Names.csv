@@ -1,0 +1,23 @@
+Feature
+numerical__Transaction Amount
+numerical__Quantity
+numerical__Customer Age
+numerical__Account Age Days
+numerical__Transaction Hour
+numerical__Transaction Day
+numerical__Transaction Month
+numerical__Day of Week
+numerical__Is Weekend
+numerical__Address Mismatch
+categorical__Payment Method_PayPal
+categorical__Payment Method_bank transfer
+categorical__Payment Method_credit card
+categorical__Payment Method_debit card
+categorical__Product Category_clothing
+categorical__Product Category_electronics
+categorical__Product Category_health & beauty
+categorical__Product Category_home & garden
+categorical__Product Category_toys & games
+categorical__Device Used_desktop
+categorical__Device Used_mobile
+categorical__Device Used_tablet
