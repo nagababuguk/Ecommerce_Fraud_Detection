@@ -29,11 +29,12 @@ classification under class imbalance.
 - Transformed predictive features: 22
 - Target variable: Is Fraudulent
 
-Dataset source: [Insert verified original dataset URL]
+Dataset source: [Fraudulent E-Commerce Transactions](https://www.kaggle.com/datasets/shriyashjagtap/fraudulent-e-commerce-transactions)
+by Shriyash Jagtap.
 
-The datasets are not included in this repository.
-Obtain them from their original source and check the
-licensing requirements before use.
+The dataset is listed under the MIT License on Kaggle.
+The datasets are not included in this repository. Review
+the source page for current licensing terms before use.
 
 Place the following files inside the data directory:
 
