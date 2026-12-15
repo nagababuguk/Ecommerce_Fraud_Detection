@@ -1,0 +1,22 @@
+{
+    "Environment": "Local",
+    "Operating System": "Windows-11-10.0.26200-SP0",
+    "Processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+    "Physical CPU Cores": 6,
+    "Logical CPU Cores": 6,
+    "RAM (GiB)": 15.361644744873047,
+    "Python Version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "CPU Workers": 2,
+    "Training Repetitions": 3,
+    "Inference Repetitions": 5,
+    "NumPy": "2.5.5",
+    "Pandas": "3.1.2",
+    "Scikit-learn": "1.10.0",
+    "XGBoost": "3.4.1",
+    "LightGBM": "4.7.0",
+    "PyTorch": "2.15.0+cpu",
+    "Device": "CPU",
+    "Dataset SHA256": "9bef47a22020e0c4d8cede8fe2dc136633f50f3bb8b23bbe71939f77850a824c",
+    "Training Records": 200000,
+    "Validation Records": 220943
+}

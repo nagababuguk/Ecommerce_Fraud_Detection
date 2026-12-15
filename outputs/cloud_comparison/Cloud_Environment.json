@@ -1,0 +1,22 @@
+{
+    "Environment": "Cloud",
+    "Operating System": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "Processor": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "Physical CPU Cores": 1,
+    "Logical CPU Cores": 2,
+    "RAM (GiB)": 12.671405792236328,
+    "Python Version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "CPU Workers": 2,
+    "Training Repetitions": 3,
+    "Inference Repetitions": 5,
+    "NumPy": "2.4.6",
+    "Pandas": "2.2.3",
+    "Scikit-learn": "1.6.1",
+    "XGBoost": "3.4.1",
+    "LightGBM": "4.6.0",
+    "PyTorch": "2.14.1+cpu",
+    "Device": "CPU",
+    "Dataset SHA256": "9bef47a22020e0c4d8cede8fe2dc136633f50f3bb8b23bbe71939f77850a824c",
+    "Training Records": 200000,
+    "Validation Records": 220943
+}

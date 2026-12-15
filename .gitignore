@@ -28,8 +28,10 @@ __pycache__/
 !/outputs/Dataset_Split_Summary.csv
 !/outputs/Feature_Transformation_Summary.csv
 !/outputs/Class_Imbalance_Summary.csv
+!/outputs/Class_Imbalance_Comparison.csv
 !/outputs/Class_Weight_Configuration.json
 !/outputs/*_Results.csv
+!/outputs/Cross_Validation_Summary.csv
 !/outputs/*_Best_Parameters.json
 !/outputs/*_Feature_Importance.csv
 !/outputs/*_Training_History.csv
@@ -42,9 +44,25 @@ __pycache__/
 !/outputs/Consolidated_Academic_Results.csv
 !/outputs/Transformed_Feature_Names.csv
 
+# Include matched local-cloud benchmark evidence
+!/outputs/cloud_comparison/
+/outputs/cloud_comparison/*
+!/outputs/cloud_comparison/Local_Benchmark_Runs.csv
+!/outputs/cloud_comparison/Cloud_Benchmark_Runs.csv
+!/outputs/cloud_comparison/Local_Benchmark_Summary.csv
+!/outputs/cloud_comparison/Cloud_Benchmark_Summary.csv
+!/outputs/cloud_comparison/Local_Inference_Runs.csv
+!/outputs/cloud_comparison/Cloud_Inference_Runs.csv
+!/outputs/cloud_comparison/Local_Cloud_Comparison.csv
+!/outputs/cloud_comparison/Local_Environment.json
+!/outputs/cloud_comparison/Cloud_Environment.json
+
 # Exclude raw processed datasets and prediction arrays
 *.npy
 /outputs/*_Dataset.csv
+
+# Archives
+*.zip
 
 # Academic documents
 /reports/
@@ -52,7 +70,19 @@ __pycache__/
 # Credentials and sensitive information
 .env
 .env.*
+credentials*
+secrets*
+*_credentials.*
+*_secrets.*
+service-account*.json
+*.token
 *.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.aws/
 
 # Temporary files
 *.tmp
