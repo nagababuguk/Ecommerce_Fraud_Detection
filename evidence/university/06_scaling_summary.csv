@@ -1,0 +1,15 @@
+Metric,Value
+Scaling Method,StandardScaler
+Random Seed,42
+Training Rows,199407
+Validation Rows,42712
+Testing Rows,42688
+Predictive Features,30
+Target,Class
+Training Mean Maximum Absolute Error,7.297594983308936e-17
+Training Std Maximum Absolute Error,2.220446049250313e-16
+Constant Features,0
+Class Values Transformed,No
+Row Records Removed,0
+Row Records Added,0
+Validation and Test Fit,Training data only

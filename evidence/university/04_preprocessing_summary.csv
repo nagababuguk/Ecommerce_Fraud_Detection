@@ -1,0 +1,21 @@
+Metric,Value
+Dataset,creditcard.xlsx
+Worksheet,in
+Original rows,284807
+Validated rows,284807
+Records removed,0
+Legitimate transactions,284315
+Fraudulent transactions,492
+Fraud percentage (%),0.1727485630620034
+Missing values,0
+Infinite values,0
+Invalid target labels,0
+Negative transaction amounts,0
+Exact duplicate-group records,1854
+Duplicate predictor records,1854
+Conflicting target-label groups,0
+Zero-amount records,1825
+Extreme transaction amounts,31904
+IQR lower bound,-101.7475
+IQR upper bound,184.5125
+Duplicate group count,283726

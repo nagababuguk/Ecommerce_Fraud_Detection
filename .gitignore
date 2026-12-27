@@ -7,19 +7,44 @@ env/
 __pycache__/
 *.pyc
 *.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# VS Code settings
+# Machine-specific IDE and operating-system files
 .vscode/
+.idea/
+*.code-workspace
+desktop.ini
+.DS_Store
+Thumbs.db
 
-# Original datasets
+# Raw and processed datasets
 /data/
+/creditcard.csv
+/University_Preliminary_Analysis/data/
+/University_Preliminary_Analysis/processed_data/
+/University_Preliminary_Analysis/outputs/
+/University_Preliminary_Analysis/scripts/save_outputs.py
+*.csv.gz
+/University_Preliminary_Analysis/outputs/**/Training_Dataset.csv
+/University_Preliminary_Analysis/outputs/**/Validation_Dataset.csv
+/University_Preliminary_Analysis/outputs/**/Testing_Dataset.csv
+/University_Preliminary_Analysis/outputs/**/*_Dataset.csv
 
-# Trained models
+# Trained models, scalers, and prediction arrays
 /models/
 *.joblib
 *.pkl
 *.pth
 *.pt
+*.h5
+*.onnx
+*.safetensors
+*.model
+*.weights
+*.npy
+*.npz
 
 # Generated outputs
 /outputs/*
@@ -57,23 +82,59 @@ __pycache__/
 !/outputs/cloud_comparison/Local_Environment.json
 !/outputs/cloud_comparison/Cloud_Environment.json
 
-# Exclude raw processed datasets and prediction arrays
-*.npy
+# Exclude generated main-project datasets
 /outputs/*_Dataset.csv
+/outputs/Cleaned_Dataset_*.csv
+/outputs/Training_Dataset.csv
+/outputs/Validation_Dataset.csv
+/outputs/Testing_Dataset.csv
 
-# Archives
+# Archives and downloaded temporary files
 *.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.download
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
 
-# Academic documents
+# Duplicate figures and non-reproducible Colab exports
+/figures - Copy/
+/NUL_LD7187_Cloud_Fraud_Detection_Benchmark.ipynb - Colab.html
+/NUL_LD7187_Cloud_Fraud_Detection_Benchmark.ipynb - Colab_files/
+
+# Private, signed, and assessment documents
 /reports/
+/University_Preliminary_Analysis/reports/
+/LD7187_Report_Template_With_Original_VSCode_Figures.docx
+**/*peer*assessment*
+**/*assessment*form*
+**/*assignment*report*
+**/*signed*.doc
+**/*signed*.docx
+**/*signed*.pdf
+**/*confidential*
+**/*private*document*
 
-# Credentials and sensitive information
+# Cloud pricing estimates and screenshots pending privacy review
+/Cloud_Comparison/
+
+# Credentials, environment variables, and sensitive information
 .env
 .env.*
+*.env
+!.env.example
 credentials*
 secrets*
 *_credentials.*
 *_secrets.*
+*.credentials
+*.secret
 service-account*.json
 *.token
 *.pem
@@ -85,7 +146,26 @@ id_ed25519
 .aws/
 
 # Temporary files
-*.tmp
 *.log
-.DS_Store
-Thumbs.db
+
+# LD7187 private material and generated runs
+/University_Preliminary_Analysis/outputs/
+/University_Preliminary_Analysis/models/
+/University_Preliminary_Analysis/data/
+/University_Preliminary_Analysis/processed_data/
+**/creditcard.xlsx
+*.docx
+*.doc
+*.xlsx
+*.html
+*.ipynb_checkpoints/
+**/[Pp]eer*.pdf
+**/*[Pp]eer*[Ff]orm*.pdf
+**/*[Pp]eer*[Aa]greement*.pdf
+**/*[Aa]ssessment*.pdf
+**/*[Dd]eclaration*.pdf
+**/*[Cc]oversheet*.pdf
+**/*[Gg]roup*[Rr]eport*.pdf
+**/*[Ss]igned*.pdf
+**/*[Pp]ricing*.pdf
+*.wdp

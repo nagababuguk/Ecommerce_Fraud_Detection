@@ -1,0 +1,4 @@
+Dataset Partition,Total Transactions,Legitimate Transactions,Fraudulent Transactions,Legitimate Percentage (%),Fraud Percentage (%),Actual Split Percentage (%),Intended Split Percentage (%),Difference from Intended (%),Number of Unique Groups,Number of Duplicate Groups,Number of Predictive Features
+Training,199407,199061,346,99.82648552959526,0.17351447040475007,70.014781940050625,70,0.014781940050625053,198608,561,30
+Validation,42712,42638,74,99.826746581756893,0.17325341824311669,14.996822409561563,15,-0.0031775904384367948,42559,112,30
+Testing,42688,42616,72,99.831334332833592,0.16866566716641679,14.988395650387806,15,-0.011604349612193587,42559,100,30

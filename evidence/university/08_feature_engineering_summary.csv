@@ -1,0 +1,11 @@
+Metric,Value
+Training rows,199407
+Validation rows,42712
+Testing rows,42688
+Original features,30
+Engineered features,2
+Modelling features,32
+Elapsed-time units confirmed,No
+Cyclical time features created,No
+Scaler fitting partition,Training only
+Training scaler row count,199407

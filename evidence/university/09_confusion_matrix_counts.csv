@@ -1,0 +1,5 @@
+Model,Cutoff,True Negative,False Positive,False Negative,True Positive,Total,Legitimate Total,Fraud Total
+Random Forest,0.66711448865764478,42611,5,19,53,42688,42616,72
+XGBoost,0.95770794153213501,42613,3,19,53,42688,42616,72
+LightGBM,1,41727,889,14,58,42688,42616,72
+Deep Neural Network,0.99988245964050293,42608,8,22,50,42688,42616,72
